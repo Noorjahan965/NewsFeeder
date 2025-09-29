@@ -1,10 +1,9 @@
+import Login from "./pages/Login";
 
 
 function App() {
     return (
-        <div className="bg-red-500">
-            hello world
-        </div>
+        <Login/>
     )
 }
 
